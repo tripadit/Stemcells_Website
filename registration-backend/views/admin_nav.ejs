@@ -1,0 +1,15 @@
+<header class="main-header">
+    <div class="logo-container">
+        <i data-feather="shield"></i>
+        <span>Admin Panel</span>
+    </div>
+    <nav class="nav-links">
+        <a href="/admin/dashboard" class="<%= current_page === 'dashboard' ? 'active' : '' %>">Book Launch</a>
+        <a href="/admin/consultations" class="<%= current_page === 'consultations' ? 'active' : '' %>">Consultations</a>
+        <a href="/admin/questions" class="<%= current_page === 'questions' ? 'active' : '' %>">Questions</a>
+    </nav>
+    <a href="/admin/logout" class="logout-button">
+        <i data-feather="log-out"></i>
+        <span>Logout</span>
+    </a>
+</header>
